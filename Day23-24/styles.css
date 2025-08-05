@@ -1,0 +1,87 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #3333;
+    color: whitesmoke;
+    padding: 15xp 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .logo h1 {
+    margin-left: 20xp;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    color:#f4f4f4;
+    text-decoration: underline;
+}
+a:hover{
+    text-decoration: underline;
+}
+main {
+    display: flex;
+    justify-content: space-between;
+    padding: 20xp;
+}
+.book-lsit {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20xp;
+}
+.book {
+    background-color: white;
+    padding: 10xp;
+    border-radius: 8xp;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.book img {
+    width: 20%;
+    height: auto;
+    border-radius: 8xp;
+}
+.book h3 {
+    font-size: 18xp;
+    margin-top: 10xp;
+}
+.book p {
+    color: green;
+    font-weight: bold;
+    margin-top: 5xp;
+}
+button.add-to-cart:hover {
+    background-color: aliceblue;
+}
+.cart {
+    flex: 1;
+    background-color: white;
+    padding: 20xp;
+    border-radius: 8xp;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.cart ul {
+    list-style-type: none;
+    margin-bottom: 20xp;
+}
+footer {
+    text-align: center;
+    padding: 10xp;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}

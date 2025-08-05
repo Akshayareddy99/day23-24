@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - ONLINE BOOKSTORE</title>
+    <!-- Link to your shared CSS file for consistent styling across all pages -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tailwind CSS CDN for utility-first styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for the Inter font, applied globally */
+        body {
+            font-family: "Inter", sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+    <header class="bg-blue-800 text-white shadow-lg py-4">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-4">
+            <div class="logo mb-4 md:mb-0">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">ONLINE BOOKSTORE</h1>
+            </div>
+            <nav>
+                <ul class="flex flex-wrap justify-center md:justify-end space-x-4 md:space-x-6">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="login.html" class="nav-link">Login</a></li>
+                    <li><a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto mt-8 p-4">
+        <section class="hero bg-blue-600 text-white p-8 rounded-lg shadow-md mb-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Your Next Great Read Awaits!</h2>
+            <p class="text-lg md:text-xl mb-6">Explore a vast collection of books across all genres. Find your perfect story today.</p>
+            <a href="categories.html" class="inline-block bg-white text-blue-600 px-8 py-3 rounded-full text-xl font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">Browse Books</a>
+        </section>
+
+        <section class="book-list bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Latest Popular Books 2025</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Book 1 -->
+                <div class="book-card bg-gray-50 p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300" data-id="1" data-name="A Court of Thorns And Roses" data-price="12.99">
+                    <img src="./images/book-4.jpg" alt="A Court of Thorns and Roses" class="w-full h-64 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">A Court of Thorns and Roses </h3>
+                    <p class="text-gray-600 mb-3">Author: Sarah J. Maas</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-600 text-2xl font-bold">$12.99</span>
+                        <button class="add-to-cart bg-green-600 text-white px-5 py-2 rounded-md hover:bg-green-700 transition duration-300 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book-card bg-gray-50 p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300" data-id="2" data-name="All the Light We Cannot See" data-price="14.99">
+                    <img src="./images/book-5.jpeg" alt="All the Light We Cannot See" class="w-full h-64 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">All the Light We Cannot See</h3>
+                    <p class="text-gray-600 mb-3">Author: Anthony Doerr</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-600 text-2xl font-bold">$14.99</span>
+                        <button class="add-to-cart bg-green-600 text-white px-5 py-2 rounded-md hover:bg-green-700 transition duration-300 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Book 3 -->
+                <div class="book-card bg-gray-50 p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300" data-id="3" data-name="The Midnight Library" data-price="10.50">
+                    <img src="./images/Book-3.jpeg" alt="The Midnight Library" class="w-full h-64 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Rebecca Yarros</h3>
+                    <p class="text-gray-600 mb-3">Author: Matt Haig</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-600 text-2xl font-bold">$10.50</span>
+                        <button class="add-to-cart bg-green-600 text-white px-5 py-2 rounded-md hover:bg-green-700 transition duration-300 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Book 4 -->
+                <div class="book-card bg-gray-50 p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300" data-id="4" data-name="Dune" data-price="16.75">
+                    <img src="./images/book-2.jpeg" alt="The CRASH" class="w-full h-64 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">The crash</h3>
+                    <p class="text-gray-600 mb-3">Author: Frank Herbert</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-600 text-2xl font-bold">$16.75</span>
+                        <button class="add-to-cart bg-green-600 text-white px-5 py-2 rounded-md hover:bg-green-700 transition duration-300 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Book 5 -->
+                <div class="book-card bg-gray-50 p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300" data-id="5" data-name="The Lord of the Rings" data-price="25.00">
+                    <img src="./images/book-1.jpg" alt="Onyx Storm" class="w-full h-64 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Onyx Storm</h3>
+                    <p class="text-gray-600 mb-3">Author: J.R.R. Tolkien</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-600 text-2xl font-bold">$25.00</span>
+                        <button class="add-to-cart bg-green-600 text-white px-5 py-2 rounded-md hover:bg-green-700 transition duration-300 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Book 6 -->
+                <div class="book-card bg-gray-50 p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300" data-id="6" data-name="Pride and Prejudice" data-price="9.99">
+                    <img src="https://placehold.co/300x450/FFECB3/000000?text=Book+6" alt="Pride and Prejudice" class="w-full h-64 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Pride and Prejudice</h3>
+                    <p class="text-gray-600 mb-3">Author: Jane Austen</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-600 text-2xl font-bold">$9.99</span>
+                        <button class="add-to-cart bg-green-600 text-white px-5 py-2 rounded-md hover:bg-green-700 transition duration-300 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6 mt-8">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 ONLINE BOOKSTORE. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-2">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to your JavaScript file for interactive elements -->
+    <script src="script.js"></script>
+</body>
+</html>

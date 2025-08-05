@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ONLINE BOOKSTORE</title>
+    <!-- Link to your shared CSS file for consistent styling across all pages -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tailwind CSS CDN for utility-first styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for the Inter font, applied globally */
+        body {
+            font-family: "Inter", sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+    <header class="bg-blue-800 text-white shadow-lg py-4">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-4">
+            <div class="logo mb-4 md:mb-0">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">ONLINE BOOKSTORE</h1>
+            </div>
+            <nav>
+                <ul class="flex flex-wrap justify-center md:justify-end space-x-4 md:space-x-6">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="login.html" class="nav-link">Login</a></li>
+                    <li><a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto mt-8 p-4">
+        <section class="bg-white p-6 rounded-lg shadow-md mb-8">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">About Our Bookstore</h2>
+            <div class="prose max-w-none text-gray-700 leading-relaxed">
+                <p class="mb-4">
+                    Welcome to **ONLINE BOOKSTORE**, your premier destination for discovering and acquiring
+                    the finest books across every genre. Established in 2025, our passion lies in connecting
+                    readers with stories, knowledge, and inspiration. We believe in the power of books to
+                    transform lives and expand horizons.
+                </p>
+                <p class="mb-4">
+                    Our carefully curated collection features bestsellers, timeless classics, new releases,
+                    and hidden gems from independent authors. Whether you're a fan of thrilling mysteries,
+                    heartwarming romances, insightful non-fiction, or captivating fantasy, you'll find
+                    something to ignite your imagination here.
+                </p>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-6">Our Mission</h3>
+                <p class="mb-4">
+                    Our mission is to foster a love for reading by providing an accessible, diverse, and
+                    user-friendly platform. We are committed to offering competitive prices, excellent
+                    customer service, and a seamless shopping experience from browsing to delivery.
+                </p>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-6">Why Choose Us?</h3>
+                <ul class="list-disc list-inside mb-4 space-y-2">
+                    <li>**Vast Selection:** Thousands of titles across all popular genres.</li>
+                    <li>**Competitive Pricing:** Great deals and discounts on your favorite books.</li>
+                    <li>**Easy Navigation:** Find what you're looking for with intuitive categories and search.</li>
+                    <li>**Secure Shopping:** Your data and transactions are always protected.</li>
+                    <li>**Dedicated Support:** Our team is here to assist you with any queries.</li>
+                </ul>
+                <p class="mb-4">
+                    Thank you for being a part of our reading community. We look forward to helping you find
+                    your next favorite book!
+                </p>
+            </div>
+        </section>
+
+        <section class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Team Member 1 -->
+                <div class="flex flex-col items-center text-center">
+                    <img src="https://placehold.co/150x150/F0F4C3/000000?text=Alice+Smith" alt="Alice Smith" class="w-32 h-32 object-cover rounded-full mb-4 border-4 border-yellow-200">
+                    <h3 class="text-xl font-semibold text-gray-800">Alice Smith</h3>
+                    <p class="text-gray-600">Founder & CEO</p>
+                    <p class="text-sm text-gray-500 mt-2">A lifelong bibliophile, passionate about making books accessible.</p>
+                </div>
+                <!-- Team Member 2 -->
+                <div class="flex flex-col items-center text-center">
+                    <img src="https://placehold.co/150x150/CFD8DC/000000?text=Bob+Johnson" alt="Bob Johnson" class="w-32 h-32 object-cover rounded-full mb-4 border-4 border-gray-300">
+                    <h3 class="text-xl font-semibold text-gray-800">Bob Johnson</h3>
+                    <p class="text-gray-600">Head of Content</p>
+                    <p class="text-sm text-gray-500 mt-2">Curating the best titles for our readers.</p>
+                </div>
+                <!-- Team Member 3 -->
+                <div class="flex flex-col items-center text-center">
+                    <img src="https://placehold.co/150x150/FFECB3/000000?text=Carol+White" alt="Carol White" class="w-32 h-32 object-cover rounded-full mb-4 border-4 border-orange-200">
+                    <h3 class="text-xl font-semibold text-gray-800">Carol White</h3>
+                    <p class="text-gray-600">Customer Relations</p>
+                    <p class="text-sm text-gray-500 mt-2">Ensuring every customer has a delightful experience.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6 mt-8">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 ONLINE BOOKSTORE. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-2">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to your JavaScript file for interactive elements (if any specific to about page) -->
+    <script src="script.js"></script>
+</body>
+</html>
